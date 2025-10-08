@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Abdullah Iqbal  
 **Machine Learning | Deep Learning Enthusiast**
 
-📍 Location: Toronto, Canada
+📍 Location: Toronto, Canada  
 🎓 Background: University of Manchester   
 
 ---
@@ -15,24 +15,19 @@
 ---
 
 ### 📊 GitHub Stats
-![Abdullah's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=radical)
+![Abdullah's GitHub stats](https://github-readme-stats.vercel.app/api?username=Abiqb93&show_icons=true&theme=radical)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Abiqb93&layout=compact&theme=radical)
 
 ---
 
-### 🏗️ Featured Projects
-[![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=PROJECT_NAME)](https://github.com/YOUR_USERNAME/PROJECT_NAME)
-[![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=SECOND_PROJECT)](https://github.com/YOUR_USERNAME/SECOND_PROJECT)
-
----
 
 ### 🛠️ Tech Stack
 💡 Python | SQL  
 🧠 PyTorch | TensorFlow | Scikit-Learn  
-🧩 Git   
+🧩 Git  
 
 ---
 
 ### 📫 Connect with Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
-[![Gmail](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL@example.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdullah-iqbal-uom/)
+[![Gmail](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:ab.iqb93@gmail.com)
