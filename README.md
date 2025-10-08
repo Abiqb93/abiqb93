@@ -1,15 +1,14 @@
 # 👋 Hi, I'm Abdullah Iqbal  
-**Machine Learning | Computer Vision | Deep Learning Enthusiast**
+**Machine Learning | Deep Learning Enthusiast**
 
-📍 Location: [Your City, Country]  
-🎓 Background: [Your University or Company]  
-🌐 Portfolio: [Your personal website or LinkedIn]  
+📍 Location: Toronto, Canada
+🎓 Background: University of Manchester   
 
 ---
 
 ### 🚀 About Me
-- 🧠 Passionate about **AI, computer vision, and data-driven systems**  
-- 💻 Building projects in **Python, PyTorch, TensorFlow, and React**  
+- 🧠 Passionate about **AI and data-driven systems**  
+- 💻 Building projects in **Python, PyTorch, and TensorFlow**  
 - 🔍 Exploring **Explainable AI and multimodal deep learning**  
 - ✍️ Occasionally writing about tech and AI research  
 
@@ -28,10 +27,9 @@
 ---
 
 ### 🛠️ Tech Stack
-💡 Python | C++ | JavaScript | SQL  
+💡 Python | SQL  
 🧠 PyTorch | TensorFlow | Scikit-Learn  
-🌐 React | Node.js | Flask  
-🧩 Git | Docker | Linux  
+🧩 Git   
 
 ---
 
